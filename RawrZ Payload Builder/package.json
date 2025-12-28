@@ -8,7 +8,7 @@
     "start": "electron ."
   },
   "devDependencies": {
-    "electron": "^25.9.8"
+    "electron": "^35.7.5"
   },
   "dependencies": {
     "archiver": "^6.0.1",
